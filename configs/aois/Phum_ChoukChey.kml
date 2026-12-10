@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="images_training" id="images_training">
+	<SimpleField name="id" type="float"></SimpleField>
+</Schema>
+<Folder><name>images_training</name>
+  <Placemark id="images_training.1">
+	<name>Chouk Chey</name>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#images_training">
+		<SimpleData name="id">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>102.691878028962,13.7547741992046 102.69151017621,13.7728410334668 102.709994471716,13.7732000294592 102.710360913172,13.7551329460439 102.691878028962,13.7547741992046</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

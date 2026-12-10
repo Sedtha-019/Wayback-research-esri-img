@@ -1,0 +1,3 @@
+kml_file,status,note,aoi_hash,n_polygons,area_km2,before_date,after_date,before_release,after_release,before_capture,after_capture,zoom,tiles_total,tiles_404,tiles_failed,pct_tiles_unchanged,pieces,size_gb,user,data_path,started_utc,updated_utc
+Phum_ChoukChey.kml,complete,,4708396d69,1,4.0,2025-07-31,latest,49999,3692,2019-12-13,2026-03-03,18,225,0,0,0.0,1,0.145,sedtha-omc-001,D:\RS\wayback-research\data\Phum_ChoukChey,2026-12-10 06:04,2026-12-10 06:05
+example_pp_small.kml,new,planned,f4b81456d7,1,0.51,2025-07-31,latest,49999,3692,2025-01-09,2026-04-04,19,110,,,0.0,,,,,,2026-12-10 05:56

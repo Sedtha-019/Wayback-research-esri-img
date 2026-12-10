@@ -1,0 +1,27 @@
+# Python virtual environment (we use .venv; the env/ folder holds setup files and IS committed)
+.venv/
+venv/
+
+# Secrets / personal settings
+.env
+
+# Python and Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Downloaded data: never commit images
+data/*
+!data/.gitkeep
+*.tif
+*.tiff
+*.vrt
+*.ovr
+*.aux.xml
+*.part
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

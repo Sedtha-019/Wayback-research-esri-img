@@ -1,0 +1,13 @@
+# Same line endings for everyone (Windows and Mac/Linux)
+* text=auto
+*.csv text eol=lf
+*.kml text eol=lf
+*.yml text eol=lf
+
+# Tracker: if two people change it at the same time, keep both versions of the lines.
+# The notebook removes duplicates (it keeps the most recently updated row per KML).
+configs/aoi_tracker.csv merge=union
+
+# Remove notebook outputs before commit (needs: pip install nbstripout, then: nbstripout --install)
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb

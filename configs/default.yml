@@ -1,0 +1,19 @@
+# Default settings for everyone. Change them only if the team agrees.
+
+# Dates: the release closest to each date is used. "latest" = newest release.
+before_date: "2025-07-31"
+after_date: "latest"
+
+# Zoom levels to try, sharpest first. 19 = ~0.3 m/px, 18 = ~0.6 m/px.
+zooms_to_try: [19, 18, 20]
+
+# Output
+resolution_m: 0.5        # metres per pixel of the final pieces
+piece_px: 4096           # piece size in pixels: 4096 x 0.5 m = 2 km
+
+# Download
+chunk_tiles: 16          # one chunk = 16 x 16 tiles, saved as soon as it is complete
+workers: 4               # downloads at the same time (keep it small, be gentle with the server)
+
+# Safety
+max_area_km2: 25         # KMLs bigger than this are blocked: split them into smaller KMLs

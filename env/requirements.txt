@@ -1,0 +1,24 @@
+# Core
+numpy
+pandas
+requests
+pyyaml
+python-dotenv
+pillow
+
+# Geo
+rasterio>=1.3
+geopandas>=0.14
+pyogrio
+shapely>=2.0
+pyproj
+
+# Notebooks, maps and plots
+jupyter
+ipykernel
+matplotlib
+folium
+mapclassify
+
+# Strips notebook outputs before commit
+nbstripout

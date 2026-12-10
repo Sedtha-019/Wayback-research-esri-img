@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>example_pp_small</name>
+    <Placemark>
+      <name>Independence Monument area (test, about 0.5 km2)</name>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              104.925,11.553,0 104.932,11.553,0 104.932,11.559,0 104.925,11.559,0 104.925,11.553,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>
